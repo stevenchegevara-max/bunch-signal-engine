@@ -1,0 +1,18 @@
+[
+  {
+    "source": "companies_house",
+    "id_type": "ch_number",
+    "source_id": "LP900099",
+    "name": "Elmstone Ventures Fund II LP (example)",
+    "country": "GB",
+    "status": "active",
+    "address": "",
+    "website": "",
+    "ch_number": "LP900099",
+    "permissions": [
+      "limited-partnership"
+    ],
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/LP900099",
+    "seen_on": "2026-12-14"
+  }
+]

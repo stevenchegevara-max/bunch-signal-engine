@@ -1,0 +1,83 @@
+[
+  {
+    "source": "fca_register",
+    "id_type": "fca_frn",
+    "source_id": "900001",
+    "name": "Northbridge Capital Partners LLP (example)",
+    "country": "GB",
+    "status": "Authorised",
+    "address": "",
+    "website": "https://www.northbridgecapital.example",
+    "ch_number": "OC900001",
+    "permissions": [
+      "Managing an unauthorised AIF"
+    ],
+    "source_url": "https://register.fca.org.uk/s/firm?id=900001",
+    "seen_on": "2026-12-14"
+  },
+  {
+    "source": "fca_register",
+    "id_type": "fca_frn",
+    "source_id": "900002",
+    "name": "Elmstone Ventures Ltd (example)",
+    "country": "GB",
+    "status": "Authorised",
+    "address": "",
+    "website": "https://elmstone.example",
+    "ch_number": "09000002",
+    "permissions": [
+      "Managing an unauthorised AIF"
+    ],
+    "source_url": "https://register.fca.org.uk/s/firm?id=900002",
+    "seen_on": "2026-12-14"
+  },
+  {
+    "source": "fca_register",
+    "id_type": "fca_frn",
+    "source_id": "900003",
+    "name": "Harbourline Investment Management Ltd (example)",
+    "country": "GB",
+    "status": "Authorised",
+    "address": "",
+    "website": "https://harbourline.example",
+    "ch_number": "09000003",
+    "permissions": [
+      "Managing an unauthorised AIF",
+      "Managing a UCITS"
+    ],
+    "source_url": "https://register.fca.org.uk/s/firm?id=900003",
+    "seen_on": "2026-12-14"
+  },
+  {
+    "source": "fca_register",
+    "id_type": "fca_frn",
+    "source_id": "900004",
+    "name": "Corvid Private Equity LLP (example)",
+    "country": "GB",
+    "status": "Authorised",
+    "address": "",
+    "website": "https://corvidpe.example",
+    "ch_number": "OC900004",
+    "permissions": [
+      "Managing an unauthorised AIF"
+    ],
+    "source_url": "https://register.fca.org.uk/s/firm?id=900004",
+    "seen_on": "2026-12-14"
+  },
+  {
+    "source": "fca_register",
+    "id_type": "fca_frn",
+    "source_id": "900005",
+    "name": "Larkspur Growth Partners LLP (example)",
+    "country": "GB",
+    "status": "Authorised",
+    "address": "",
+    "website": "https://larkspur.example",
+    "ch_number": "OC900005",
+    "permissions": [
+      "Managing an unauthorised AIF"
+    ],
+    "source_url": "https://register.fca.org.uk/s/firm?id=900005",
+    "seen_on": "2026-12-14"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "source": "cssf_register",
+    "id_type": "cssf_id",
+    "source_id": "A00001",
+    "name": "Moselle Fund Management S.a r.l. (example)",
+    "country": "LU",
+    "status": "Authorised",
+    "address": "",
+    "website": "https://moselle.example",
+    "ch_number": "",
+    "permissions": [
+      "AIFM"
+    ],
+    "source_url": "https://www.cssf.lu/en/search-entities/",
+    "seen_on": "2026-12-14"
+  },
+  {
+    "source": "cssf_register",
+    "id_type": "cssf_id",
+    "source_id": "A00002",
+    "name": "Corvid Private Equity S.a r.l. (example)",
+    "country": "LU",
+    "status": "Authorised",
+    "address": "",
+    "website": "",
+    "ch_number": "",
+    "permissions": [
+      "AIFM"
+    ],
+    "source_url": "https://www.cssf.lu/en/search-entities/",
+    "seen_on": "2026-12-14"
+  },
+  {
+    "source": "cssf_register",
+    "id_type": "cssf_id",
+    "source_id": "A00003",
+    "name": "Vianden Capital Management S.a r.l. (example)",
+    "country": "LU",
+    "status": "Authorised",
+    "address": "",
+    "website": "https://vianden.example",
+    "ch_number": "",
+    "permissions": [
+      "AIFM"
+    ],
+    "source_url": "https://www.cssf.lu/en/search-entities/",
+    "seen_on": "2026-12-14"
+  }
+]

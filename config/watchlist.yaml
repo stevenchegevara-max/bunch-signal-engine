@@ -1,0 +1,40 @@
+# What the engine watches. Public sources only.
+
+fca:
+  # The FCA register API looks firms up one by one or by search.
+  # So we watch (1) known firm reference numbers and (2) search terms
+  # that catch new fund managers, and compare results week to week.
+  firm_reference_numbers: []      # add real FRNs here, e.g. from bunch's target list
+  search_terms:
+    - "capital partners"
+    - "ventures"
+    - "fund management"
+    - "investment management"
+    - "private equity"
+
+companies_house:
+  # New UK entities that look like funds or fund managers.
+  # SIC codes: to verify before relying on them.
+  sic_codes: ["64303", "66300", "64301"]
+  company_types: ["limited-partnership", "llp"]
+  name_keywords: ["fund", "lp", "gp", "capital", "ventures", "partners"]
+  incorporated_in_last_days: 14
+
+cssf:
+  # Luxembourg. The CSSF publishes lists of supervised entities.
+  # The prototype reads a CSV export. Format to confirm before going live.
+  csv_path: "data/cssf/latest.csv"
+
+jobs:
+  # Public job board feeds. Add the board names of target managers.
+  greenhouse: []
+  lever: []
+  ashby: []
+  title_keywords:
+    - "fund operations"
+    - "fund accountant"
+    - "fund controller"
+    - "investor relations"
+    - "head of finance"
+    - "cfo"
+    - "fund administration"

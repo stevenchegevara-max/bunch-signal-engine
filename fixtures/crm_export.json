@@ -1,0 +1,92 @@
+[
+  {
+    "id": "c1",
+    "name": "Northbridge Capital Partners LLP",
+    "domain": "northbridgecapital.example",
+    "regulator_id": "fca_frn:900001",
+    "country": "GB",
+    "owner": "AE UK",
+    "last_confirmed": "2026-11-30"
+  },
+  {
+    "id": "c2",
+    "name": "Northbridge Capital Partners",
+    "domain": "",
+    "regulator_id": "",
+    "country": "GB",
+    "owner": "",
+    "last_confirmed": "2025-06-01"
+  },
+  {
+    "id": "c3",
+    "name": "Elmstone Ventures Ltd",
+    "domain": "elmstone.example",
+    "regulator_id": "fca_frn:900002",
+    "country": "GB",
+    "owner": "AE UK",
+    "last_confirmed": "2026-10-01"
+  },
+  {
+    "id": "c4",
+    "name": "Harbourline Investment Management",
+    "domain": "harbourline.example",
+    "regulator_id": "",
+    "country": "GB",
+    "owner": "AE UK",
+    "last_confirmed": "2026-12-01"
+  },
+  {
+    "id": "c5",
+    "name": "Moselle Fund Management Sarl",
+    "domain": "moselle.example",
+    "regulator_id": "cssf_id:A00001",
+    "country": "LU",
+    "owner": "AE Luxembourg",
+    "last_confirmed": "2026-12-02"
+  },
+  {
+    "id": "c6",
+    "name": "Moselle Fund Management",
+    "domain": "moselle.example",
+    "regulator_id": "",
+    "country": "",
+    "owner": "",
+    "last_confirmed": ""
+  },
+  {
+    "id": "c7",
+    "name": "Corvid Private Equity LLP",
+    "domain": "corvidpe.example",
+    "regulator_id": "fca_frn:900004",
+    "country": "GB",
+    "owner": "AE UK",
+    "last_confirmed": "2026-09-01"
+  },
+  {
+    "id": "c8",
+    "name": "Corvid Private Equity Sarl",
+    "domain": "",
+    "regulator_id": "cssf_id:A00002",
+    "country": "LU",
+    "owner": "AE Luxembourg",
+    "last_confirmed": "2026-11-15"
+  },
+  {
+    "id": "c9",
+    "name": "Spree Capital GmbH",
+    "domain": "spree.example",
+    "regulator_id": "",
+    "country": "DE",
+    "owner": "AE Germany",
+    "last_confirmed": "2026-08-20"
+  },
+  {
+    "id": "c10",
+    "name": "Tiergarten Ventures GmbH",
+    "domain": "",
+    "regulator_id": "",
+    "country": "DE",
+    "owner": "",
+    "last_confirmed": "2024-12-01"
+  }
+]

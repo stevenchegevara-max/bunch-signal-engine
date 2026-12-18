@@ -1,0 +1,49 @@
+# Trust rules. Readable by the whole team. Change here, not in code.
+
+# Which ID wins when a firm has several. First match is the canonical ID.
+id_priority:
+  - fca_frn        # UK regulator reference number
+  - cssf_id        # Luxembourg regulator ID
+  - bafin_id       # Germany regulator ID (later)
+  - ch_number      # UK company number
+  - domain         # website domain, last resort
+
+# When two sources disagree on a value, the higher one wins.
+# The losing value is kept in history, never deleted.
+source_priority:
+  - fca_register
+  - cssf_register
+  - companies_house
+  - verified_provider   # Cognism, Clay waterfall (after they win the test)
+  - bulk_import         # Preqin and similar
+  - investor_shared     # contacts shared by investors
+
+# Merge rules
+merge:
+  auto_merge_only_on_exact_id: true
+  name_only_match_goes_to_review: true
+
+# Freshness
+stale_after_days: 90
+stale_records_create_tasks: false
+
+# Which signals create a seller task, and how sure we are
+signals:
+  new_firm:            {creates_task: true,  confidence: high}
+  status_changed:      {creates_task: true,  confidence: high}
+  name_changed:        {creates_task: false, confidence: high}
+  permission_added:    {creates_task: true,  confidence: high}
+  new_fund_entity:     {creates_task: true,  confidence: medium}
+  fund_ops_job:        {creates_task: true,  confidence: medium}
+  removed_from_register: {creates_task: false, confidence: high}
+
+# Owners by country. Placeholders until we know the real team.
+owners:
+  GB: "AE UK"
+  LU: "AE Luxembourg"
+  DE: "AE Germany"
+  default: "GTM review queue"
+
+# Alerts
+alerts:
+  fail_if_zero_signals_after_runs: 3

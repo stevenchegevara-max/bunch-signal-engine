@@ -1,0 +1,5 @@
+# Versions verified with Python 3.14.11 (.venv314) on 2026-12-16. Also passes tests on 3.9.6.
+requests>=2.32,<3
+PyYAML>=6.0,<7
+python-dotenv>=1.0,<2
+pytest>=8.0,<10
