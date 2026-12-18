@@ -1,0 +1,9 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+data/snapshots/
+out/
+out_demo/
+.venv314/
+data/
