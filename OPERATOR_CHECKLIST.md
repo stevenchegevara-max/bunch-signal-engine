@@ -1,6 +1,6 @@
 # Operator checklist: before any live use
 
-Status of the code: offline behaviour is tested (64 tests, Python 3.9.6 and 3.14.11). No live API has ever been called. Everything under "Verify" below is unconfirmed until you do it.
+Status of the code: offline behaviour is tested (1129 tests, Python 3.9.6 and 3.14.11). No live API has ever been called. Everything under "Verify" below is unconfirmed until you do it.
 
 ## 1. You must supply
 
